@@ -1,0 +1,77 @@
+.view{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: whitesmoke;
+    position: relative;
+}
+.view-rest{
+    position: fixed;
+    top: 10px;
+    left: 80px;
+}
+.view-rest:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+.view-container{
+    width: 90%;
+    height: 90%;
+    display: flex;
+    background-color: white;
+    border-radius: 5px;;
+}
+#view-name{
+    font-size: 64px;
+}
+.view-image-container{
+    flex: 2;
+    border-right: 2px solid whitesmoke;
+}
+.view-image-container img{
+    width: 100%;
+    object-fit: contain;
+}
+.view-info-container{
+    flex: 3;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.view-info-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.view-name{
+    flex: 1;
+}
+.view-buttons{
+    display: flex;
+    justify-content: space-evenly;
+}
+.view-info-section{
+    flex: 5;
+}
+.view-buttons div{
+    padding: 30px 100px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.view-edit{
+    background-color: gainsboro;
+}
+.view-remove{
+    background-color: rgb(255, 99, 99);
+}
+.view-info-label{
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}

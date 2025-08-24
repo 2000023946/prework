@@ -1,0 +1,12 @@
+Before you start development, take some 
+time to plan out what is needed and how the 
+different parts will look.
+
+Don't forget, a user should be able to:
+
+View all content creators
+View a single content creator
+Visit a content creator's channel or page
+Edit a content creator
+Delete a content creator
+Add a content creator

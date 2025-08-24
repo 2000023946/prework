@@ -1,0 +1,32 @@
+.show{
+    background-color: whitesmoke;
+    width: 100vw;
+    height: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.show-container{
+    width: 90%;
+    height: 87%;
+}
+.show-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 16px;
+}
+.show-addButton{
+    position: fixed;
+    top: 9px;
+    border: 1px solid black;
+    padding: 10px 70px;
+    font-size: 30px;
+    font-weight: 700;
+    background-color: white;
+    cursor: pointer;
+    z-index: 1;
+    border-radius: 3px;;
+}
+.show-addButton:hover{
+    background-color: rgb(240, 238, 238);
+}
